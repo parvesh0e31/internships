@@ -1,0 +1,113 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2908
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue;}
+{\colortbl;\red255\green255\blue255;\red14\green23\blue71;\red255\green255\blue255;\red14\green23\blue71;
+\red14\green23\blue71;\red14\green23\blue71;\red14\green23\blue71;\red14\green23\blue71;\red14\green23\blue71;
+\red17\green136\blue157;\red14\green23\blue71;\red20\green23\blue41;\red14\green23\blue71;}
+{\*\expandedcolortbl;;\cssrgb\c6667\c13333\c34902;\cssrgb\c100000\c100000\c100000;\cssrgb\c6667\c13333\c34902\c45098;
+\cssrgb\c6667\c13333\c34902\c54902;\cssrgb\c6667\c13333\c34902\c5882;\cssrgb\c6667\c13333\c34902\c74902;\cssrgb\c6667\c13333\c34902\c3137;\cssrgb\c6667\c13333\c34902\c50196;
+\cssrgb\c0\c60000\c67843;\cssrgb\c6667\c13333\c34902\c60000;\cssrgb\c10196\c12157\c21176;\cssrgb\c6667\c13333\c34902\c80000;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\qc\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+Brief\cb2 \
+\
+\pard\pardeftab720\qc\partightenfactor0
+\cf4 \cb3 Requirements
+\fs22 \cf5 \cb6 10
+\fs28 \cf4 \cb1 \
+\cb3 Studio files
+\fs22 \cf5 \cb6 4
+\fs28 \cf4 \cb1 \
+\pard\pardeftab720\partightenfactor0
+
+\fs30 \cf7 \cb3 BrightLeaf Organics has been breached by a threat group called DarkLeaf. You are the incoming analyst. Using the three evidence files provided \'97 a packet capture, an SSH authentication log, and a disk image \'97 investigate the attack end to end, prove what happened, connect the evidence into one story, and report it professionally.\
+\
+This is an individual, graded challenge used for shortlisting. It is harder than the daily labs and must be done entirely on your own. Work only on the provided evidence files and your own lab VMs \'97 never a real system.\
+\
+The challenge has five phases (100 points):\
+Phase 1 \'97 Network forensics (25): find the attacker, the open ports, the plaintext FTP login, and the C2 beacon (decode the hidden domain).\
+Phase 2 \'97 Log analysis (20): identify the password-spray attack, the compromised account, and the privilege escalation + persistence.\
+Phase 3 \'97 Disk forensics (20): verify the image hash, recover the deleted file, and extract the staged files and flag.\
+Phase 4 \'97 Connect the attack (20): link the evidence into one timeline and map it to the cyber kill chain / MITRE ATT&CK.\
+Phase 5 \'97 Report & defend (15): write an executive summary, a prioritised risk register, and the single most important control.\
+\
+Bonus (+10, tie-breaker): decode technique explained, a working detection rule, and an incident-response playbook.\
+\
+Submit one PDF report with a screenshot of evidence for every finding. Full instructions, scoring, and the evidence files are attached. Candidates are ranked by total score, then by how well they connected the evidence and the clarity of their report.\
+\
+\
+\
+\pard\pardeftab720\qc\partightenfactor0
+
+\fs24 \cf2 \cb8 0/10\cb1 \
+\pard\pardeftab720\partightenfactor0
+
+\fs28 \cf2 \cb8 Your checklist\cb1 \
+
+\fs25 \cf9 \cb8 Tick items off as you build. Saved on this device only.\cb1 \
+
+\fs26 \cf10 \
+\cf11 \cb3 Objectives
+\fs32 \cf12 \cb1 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls1\ilvl0
+\fs28 \cf13 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Investigate network traffic, logs and a disk image to reconstruct a real attack
+\fs32 \cf12 \cb1 \
+\ls1\ilvl0
+\fs28 \cf13 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Recover deleted evidence and extract indicators of compromise
+\fs32 \cf12 \cb1 \
+\ls1\ilvl0
+\fs28 \cf13 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Connect separate evidence sources into one coherent attack timeline
+\fs32 \cf12 \cb1 \
+\ls1\ilvl0
+\fs28 \cf13 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Map the attack to the cyber kill chain / MITRE ATT&CK
+\fs32 \cf12 \cb1 \
+\ls1\ilvl0
+\fs28 \cf13 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Communicate findings in a clear, professional security report
+\fs32 \cf12 \cb1 \
+\pard\pardeftab720\partightenfactor0
+
+\fs26 \cf10 \
+\cf11 \cb3 Deliverables
+\fs32 \cf12 \cb1 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls2\ilvl0
+\fs28 \cf13 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+One PDF report (10\'9620 pages) answering all five phases
+\fs32 \cf12 \cb1 \
+\ls2\ilvl0
+\fs28 \cf13 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+A screenshot of evidence for every finding
+\fs32 \cf12 \cb1 \
+\ls2\ilvl0
+\fs28 \cf13 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+A single connected attack timeline
+\fs32 \cf12 \cb1 \
+\ls2\ilvl0
+\fs28 \cf13 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+An executive summary, risk register and key-control recommendation
+\fs32 \cf12 \cb1 \
+\ls2\ilvl0
+\fs28 \cf13 \cb8 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+(Bonus) a detection rule and an incident-response playbook
+\fs30 \cf7 \cb3 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \
+\
+\
+\
+\
+\
+\
+\
+}
